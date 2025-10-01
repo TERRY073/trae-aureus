@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="proteinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a6c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4286f4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Fondo del producto -->
+  <rect x="10" y="10" width="280" height="380" rx="20" fill="#f5f5f5" />
+  
+  <!-- Bote de proteína -->
+  <path d="M100,80 L200,80 L220,100 L220,350 L80,350 L80,100 Z" fill="url(#proteinGrad)" />
+  <ellipse cx="150" cy="80" rx="50" ry="15" fill="url(#proteinGrad)" />
+  <ellipse cx="150" cy="80" rx="40" ry="10" fill="#f5f5f5" />
+  
+  <!-- Tapa -->
+  <path d="M110,60 L190,60 L190,80 L110,80 Z" fill="#333" />
+  <ellipse cx="150" cy="60" rx="40" ry="10" fill="#333" />
+  
+  <!-- Etiqueta -->
+  <rect x="100" y="120" width="100" height="150" rx="5" fill="white" />
+  
+  <!-- Texto en la etiqueta -->
+  <text x="150" y="150" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a2a6c">WHEY</text>
+  <text x="150" y="170" font-family="Arial" font-size="14" text-anchor="middle" fill="#1a2a6c">PROTEIN</text>
+  <text x="150" y="190" font-family="Arial" font-size="12" text-anchor="middle" fill="#1a2a6c">PREMIUM</text>
+  
+  <!-- Detalles de la etiqueta -->
+  <rect x="110" y="210" width="80" height="40" rx="5" fill="#f0f0f0" />
+  <text x="150" y="230" font-family="Arial" font-size="10" text-anchor="middle" fill="#333">30g PROTEIN</text>
+  <text x="150" y="245" font-family="Arial" font-size="10" text-anchor="middle" fill="#333">PER SERVING</text>
+  
+  <!-- Más detalles -->
+  <line x1="110" y1="260" x2="190" y2="260" stroke="#ddd" stroke-width="1" />
+  <text x="150" y="275" font-family="Arial" font-size="8" text-anchor="middle" fill="#666">LOW CARB</text>
+  <text x="150" y="290" font-family="Arial" font-size="8" text-anchor="middle" fill="#666">SUGAR FREE</text>
+</svg>

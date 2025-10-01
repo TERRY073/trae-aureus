@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | AUREUS</title>
+    <meta name="description" content="Tienda de productos fitness, suplementos y equipamiento deportivo.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <span><strong>AUREUS</strong></span>
+                </a>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">Sobre Mí</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Servicios</a></li>
+                        <li class="nav-item"><a href="shop.html" class="nav-link active">Tienda</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    </ul>
+                    <div class="nav-close" id="navClose">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <div class="currency-selector">
+                        <select id="currency">
+                            <option value="COP" selected>COP</option>
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                        </select>
+                    </div>
+                    <div class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="nav-toggle" id="navToggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Shop Section -->
+    <section class="shop section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tienda</h2>
+                <p class="section-subtitle">Productos seleccionados para optimizar tu rendimiento</p>
+            </div>
+            
+            <div class="shop-filters">
+                <div class="filter-categories">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="supplements">Suplementos</button>
+                    <button class="filter-btn" data-filter="equipment">Equipamiento</button>
+                    <button class="filter-btn" data-filter="clothing">Ropa</button>
+                    <button class="filter-btn" data-filter="accessories">Accesorios</button>
+                </div>
+                <div class="filter-sort">
+                    <label for="sort">Ordenar por:</label>
+                    <select id="sort">
+                        <option value="popular">Popularidad</option>
+                        <option value="price-low">Precio: Menor a Mayor</option>
+                        <option value="price-high">Precio: Mayor a Menor</option>
+                        <option value="newest">Más Recientes</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Los productos se cargarán dinámicamente desde shop.js -->
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Cargando productos...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Los items del carrito se cargarán dinámicamente -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Tu carrito está vacío</p>
+                <a href="#shop" class="btn btn-sm btn-primary">Ir a la Tienda</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalProductTitle">Nombre del Producto</h3>
+                <button class="close-modal" id="closeProductModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="product-modal-content">
+                    <div class="product-modal-img">
+                        <img id="modalProductImg" src="" alt="Producto">
+                    </div>
+                    <div class="product-modal-info">
+                        <div class="product-modal-price">
+                            <span id="modalProductPrice">$0</span>
+                        </div>
+                        <div class="product-modal-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-modal-description">
+                            <p id="modalProductDescription">Descripción del producto...</p>
+                        </div>
+                        <div class="product-modal-features">
+                            <h4>Características:</h4>
+                            <ul id="modalProductFeatures">
+                                <!-- Las características se cargarán dinámicamente -->
+                            </ul>
+                        </div>
+                        <div class="product-modal-actions">
+                            <div class="quantity-selector">
+                                <button class="quantity-btn minus" id="quantityMinus">-</button>
+                                <input type="number" id="productQuantity" value="1" min="1" max="10">
+                                <button class="quantity-btn plus" id="quantityPlus">+</button>
+                            </div>
+                            <button class="btn btn-primary" id="addToCartModal">
+                                <i class="fas fa-cart-plus"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <h3>AUREUS</h3>
+                    <p>Transformando vidas a través del fitness personalizado</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Sobre Mí</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="shop.html">Tienda</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Calle Principal #123, Bogotá, Colombia</li>
+                        <li><i class="fas fa-phone"></i> +57 300 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@aureus.com</li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AUREUS. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>

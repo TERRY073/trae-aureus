@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREUS | Entrenamiento Personalizado</title>
+    <meta name="description" content="Coaching fitness personalizado, planes de entrenamiento, nutrición y tienda de productos deportivos.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <span><strong>AUREUS</strong></span>
+                </a>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#home" class="nav-link active">Inicio</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link">Sobre Mí</a></li>
+                        <li class="nav-item"><a href="#services" class="nav-link">Servicios</a></li>
+                        <li class="nav-item"><a href="#shop" class="nav-link">Tienda</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contacto</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    </ul>
+                    <div class="nav-close" id="navClose">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <div class="currency-selector">
+                        <select id="currency">
+                            <option value="COP" selected>COP</option>
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                        </select>
+                    </div>
+                    <div class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="nav-toggle" id="navToggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transforma tu cuerpo, <span class="highlight">cambia tu vida</span></h1>
+                <p>Entrenamiento personalizado para alcanzar tus objetivos fitness con planes adaptados a tus necesidades.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Conoce mis servicios</a>
+                    <a href="#contact" class="btn btn-outline">Contactar ahora</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="img/hero-coach.webp" alt="Coach de fitness profesional">
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,149.3C960,160,1056,160,1152,138.7C1248,117,1344,75,1392,53.3L1440,32L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre <span class="highlight">Mí</span></h2>
+                <p>Conoce mi trayectoria y filosofía de entrenamiento</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img/coach-profile.webp" alt="Coach de fitness">
+                </div>
+                <div class="about-text">
+                    <h3>Carlos Mendoza</h3>
+                    <span class="coach-title">Coach Fitness Certificado</span>
+                    <p>Con más de 10 años de experiencia en el mundo del fitness, me especializo en transformar cuerpos y mentalidades. Mi enfoque se basa en planes personalizados que se adaptan a tus objetivos, condición física y disponibilidad.</p>
+                    <p>Certificado en Nutrición Deportiva, Entrenamiento Funcional y Rehabilitación Física, mi misión es ayudarte a alcanzar la mejor versión de ti mismo de manera sostenible y saludable.</p>
+                    <div class="coach-stats">
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-text">Clientes satisfechos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-text">Años de experiencia</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15</span>
+                            <span class="stat-text">Certificaciones</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mis <span class="highlight">Servicios</span></h2>
+                <p>Planes personalizados para alcanzar tus objetivos</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Entrenamiento Personal</h3>
+                    <p>Sesiones one-to-one adaptadas a tus objetivos y nivel físico, con seguimiento constante.</p>
+                    <a href="#" class="btn btn-secondary">Ver detalles</a>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-tag">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Plan Completo</h3>
+                    <p>Entrenamiento personalizado + plan nutricional + seguimiento semanal para resultados óptimos.</p>
+                    <a href="#" class="btn btn-primary">Ver detalles</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Asesoría Nutricional</h3>
+                    <p>Plan alimenticio personalizado según tus objetivos, preferencias y necesidades específicas.</p>
+                    <a href="#" class="btn btn-secondary">Ver detalles</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Coaching Online</h3>
+                    <p>Seguimiento a distancia con planes de entrenamiento, nutrición y videollamadas periódicas.</p>
+                    <a href="#" class="btn btn-secondary">Ver detalles</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section class="calendar section" id="calendar">
+        <div class="container">
+            <div class="section-header">
+                <h2>Agenda tu <span class="highlight">Sesión</span></h2>
+                <p>Reserva una cita para comenzar tu transformación</p>
+            </div>
+            <div class="calendar-container">
+                <div class="calendar-wrapper">
+                    <div class="calendar-header">
+                        <button id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                        <h3 id="currentMonth">Mayo 2023</h3>
+                        <button id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="calendar-grid" id="calendarGrid">
+                        <!-- Calendar will be generated by JavaScript -->
+                    </div>
+                </div>
+                <div class="booking-form">
+                    <h3>Detalles de la Reserva</h3>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="bookingDate">Fecha seleccionada</label>
+                            <input type="text" id="bookingDate" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingTime">Hora</label>
+                            <select id="bookingTime" required>
+                                <option value="">Selecciona una hora</option>
+                                <!-- Time slots will be generated by JavaScript -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingService">Servicio</label>
+                            <select id="bookingService" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="personal">Entrenamiento Personal</option>
+                                <option value="complete">Plan Completo</option>
+                                <option value="nutrition">Asesoría Nutricional</option>
+                                <option value="online">Coaching Online</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingName">Nombre completo</label>
+                            <input type="text" id="bookingName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingEmail">Email</label>
+                            <input type="email" id="bookingEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingPhone">Teléfono</label>
+                            <input type="tel" id="bookingPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingNotes">Notas adicionales</label>
+                            <textarea id="bookingNotes" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirmar Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section Preview -->
+    <section class="shop-preview section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tienda <span class="highlight">Fitness</span></h2>
+                <p>Productos de calidad para complementar tu entrenamiento</p>
+            </div>
+            <div class="shop-categories">
+                <button class="category-btn active" data-category="all">Todos</button>
+                <button class="category-btn" data-category="supplements">Suplementos</button>
+                <button class="category-btn" data-category="equipment">Maquinaria</button>
+                <button class="category-btn" data-category="accessories">Accesorios</button>
+                <button class="category-btn" data-category="clothing">Ropa</button>
+            </div>
+            <div class="products-grid">
+                <!-- Products will be loaded dynamically -->
+                <div class="product-card" data-category="supplements">
+                    <div class="product-badge">Nuevo</div>
+                    <div class="product-image">
+                        <img src="img/products/protein.webp" alt="Proteína Whey">
+                    </div>
+                    <div class="product-info">
+                        <h3>Proteína Whey Premium</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(24)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">€39.99</span>
+                            <span class="old-price">€49.99</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary add-to-cart" data-id="1">Añadir al carrito</button>
+                </div>
+                <div class="product-card" data-category="equipment">
+                    <div class="product-image">
+                        <img src="img/products/kettlebell.webp" alt="Kettlebell">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kettlebell 16kg Pro</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(18)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">€59.99</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary add-to-cart" data-id="2">Añadir al carrito</button>
+                </div>
+                <div class="product-card" data-category="accessories">
+                    <div class="product-badge">Oferta</div>
+                    <div class="product-image">
+                        <img src="img/products/resistance-bands.webp" alt="Bandas de resistencia">
+                    </div>
+                    <div class="product-info">
+                        <h3>Set Bandas de Resistencia</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(32)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">€24.99</span>
+                            <span class="old-price">€34.99</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary add-to-cart" data-id="3">Añadir al carrito</button>
+                </div>
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="img/products/tshirt.webp" alt="Camiseta deportiva">
+                    </div>
+                    <div class="product-info">
+                        <h3>Camiseta Técnica Fitness</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                            <span>(12)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">€29.99</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary add-to-cart" data-id="4">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="shop-cta">
+                <a href="shop.html" class="btn btn-outline btn-lg">Ver todos los productos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que dicen mis <span class="highlight">Clientes</span></h2>
+                <p>Historias reales de transformación</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="img/testimonials/client1.webp" alt="Cliente satisfecho">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Después de 3 meses siguiendo el plan completo, he perdido 15kg y ganado masa muscular. La combinación de entrenamiento y nutrición personalizada ha sido clave."</p>
+                        <div class="testimonial-author">
+                            <h4>Laura Martínez</h4>
+                            <span>Cliente desde 2021</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="img/testimonials/client2.webp" alt="Cliente satisfecho">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"El coaching online ha sido perfecto para mi estilo de vida. A pesar de la distancia, el seguimiento es constante y los resultados increíbles. Totalmente recomendado."</p>
+                        <div class="testimonial-author">
+                            <h4>Miguel Sánchez</h4>
+                            <span>Cliente desde 2022</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="img/testimonials/client3.webp" alt="Cliente satisfecho">
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"La asesoría nutricional cambió mi relación con la comida. Ahora disfruto de una alimentación saludable que se adapta a mi estilo de vida y me ayuda a mantenerme en forma."</p>
+                        <div class="testimonial-author">
+                            <h4>Ana López</h4>
+                            <span>Cliente desde 2020</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section class="ai-assistant section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Asistente <span class="highlight">Fitness IA</span></h2>
+                <p>Tu consultor personal disponible 24/7</p>
+            </div>
+            <div class="ai-container">
+                <div class="ai-content">
+                    <h3>Resuelve tus dudas al instante</h3>
+                    <p>Nuestro asistente de inteligencia artificial está especializado en fitness, nutrición y entrenamiento. Consulta cualquier duda sobre:</p>
+                    <ul class="ai-features">
+                        <li><i class="fas fa-check-circle"></i> Rutinas de entrenamiento</li>
+                        <li><i class="fas fa-check-circle"></i> Nutrición deportiva</li>
+                        <li><i class="fas fa-check-circle"></i> Suplementación</li>
+                        <li><i class="fas fa-check-circle"></i> Técnicas de ejercicios</li>
+                        <li><i class="fas fa-check-circle"></i> Consejos para recuperación</li>
+                    </ul>
+                    <button class="btn btn-primary" id="openAiChat">Hablar con el asistente</button>
+                </div>
+                <div class="ai-image">
+                    <img src="img/ai-assistant.svg" alt="Asistente de IA Fitness">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ponte en <span class="highlight">Contacto</span></h2>
+                <p>Estoy aquí para resolver todas tus dudas</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>info@fitcoachpro.com</p>
+                        <a href="mailto:info@fitcoachpro.com" class="contact-link">Enviar email</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>+34 612 345 678</p>
+                        <a href="https://wa.me/34612345678" class="contact-link" target="_blank">Enviar mensaje</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Ubicación</h3>
+                        <p>Calle Fitness 123, Madrid</p>
+                        <a href="https://maps.google.com" class="contact-link" target="_blank">Ver en mapa</a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Nombre completo</label>
+                            <input type="text" id="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Asunto</label>
+                            <input type="text" id="contactSubject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Mensaje</label>
+                            <textarea id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="img/logo.svg" alt="FitCoach Pro Logo">
+                    <h3>FitCoach<strong>Pro</strong></h3>
+                    <p>Transformando vidas a través del fitness</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Enlaces rápidos</h4>
+                        <ul>
+                            <li><a href="#home">Inicio</a></li>
+                            <li><a href="#about">Sobre Mí</a></li>
+                            <li><a href="#services">Servicios</a></li>
+                            <li><a href="#shop">Tienda</a></li>
+                            <li><a href="#contact">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Servicios</h4>
+                        <ul>
+                            <li><a href="#">Entrenamiento Personal</a></li>
+                            <li><a href="#">Plan Completo</a></li>
+                            <li><a href="#">Asesoría Nutricional</a></li>
+                            <li><a href="#">Coaching Online</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Términos y Condiciones</a></li>
+                            <li><a href="#">Política de Privacidad</a></li>
+                            <li><a href="#">Política de Cookies</a></li>
+                            <li><a href="#">Política de Devoluciones</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Suscríbete a la newsletter</h4>
+                    <p>Recibe consejos, promociones y novedades directamente en tu email</p>
+                    <form id="newsletterForm">
+                        <div class="newsletter-input">
+                            <input type="email" placeholder="Tu email" required>
+                            <button type="submit" class="btn btn-primary">Suscribirse</button>
+                        </div>
+                    </form>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FitCoachPro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Carrito de compra</h3>
+            <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded dynamically -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Tu carrito está vacío</p>
+                <a href="shop.html" class="btn btn-outline">Ir a la tienda</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">€0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Finalizar compra</button>
+        </div>
+    </div>
+
+    <!-- User Dashboard Modal -->
+    <div class="modal" id="userModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Mi cuenta</h3>
+                <button class="modal-close" id="userModalClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="user-tabs">
+                    <button class="tab-btn active" data-tab="login">Iniciar sesión</button>
+                    <button class="tab-btn" data-tab="register">Registrarse</button>
+                </div>
+                <div class="tab-content active" id="loginTab">
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" id="loginEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Contraseña</label>
+                            <input type="password" id="loginPassword" required>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="rememberMe">
+                            <label for="rememberMe">Recordarme</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Iniciar sesión</button>
+                        <div class="form-footer">
+                            <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+                        </div>
+                    </form>
+                </div>
+                <div class="tab-content" id="registerTab">
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label for="registerName">Nombre completo</label>
+                            <input type="text" id="registerName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="registerEmail">Email</label>
+                            <input type="email" id="registerEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="registerPassword">Contraseña</label>
+                            <input type="password" id="registerPassword" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="registerPasswordConfirm">Confirmar contraseña</label>
+                            <input type="password" id="registerPasswordConfirm" required>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="termsAgree" required>
+                            <label for="termsAgree">Acepto los términos y condiciones</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Registrarse</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Chat Modal -->
+    <div class="modal" id="aiChatModal">
+        <div class="modal-content ai-chat-modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-robot"></i> Asistente Fitness IA</h3>
+                <button class="modal-close" id="aiChatClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="chat-container" id="chatContainer">
+                    <div class="chat-message bot">
+                        <div class="chat-bubble">
+                            <p>¡Hola! Soy tu asistente fitness personal. ¿En qué puedo ayudarte hoy?</p>
+                        </div>
+                        <span class="chat-time">Ahora</span>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="userMessage" placeholder="Escribe tu pregunta aquí...">
+                    <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+                </div>
+                <div class="chat-suggestions">
+                    <button class="suggestion-btn">¿Cómo ganar masa muscular?</button>
+                    <button class="suggestion-btn">Consejos para perder peso</button>
+                    <button class="suggestion-btn">Mejores suplementos</button>
+                    <button class="suggestion-btn">Rutina para principiantes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Back to top button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/calendar.js"></script>
+    <script src="js/ai-assistant.js"></script>
+</body>
+</html>

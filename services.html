@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | AUREUS</title>
+    <meta name="description" content="Descubre nuestros servicios de entrenamiento personalizado, planes de nutrición y más.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <span><strong>AUREUS</strong></span>
+                </a>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">Sobre Mí</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link active">Servicios</a></li>
+                        <li class="nav-item"><a href="shop.html" class="nav-link">Tienda</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    </ul>
+                    <div class="nav-close" id="navClose">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <div class="currency-selector">
+                        <select id="currency">
+                            <option value="COP" selected>COP</option>
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                        </select>
+                    </div>
+                    <div class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="nav-toggle" id="navToggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mis Servicios</h2>
+                <p class="section-subtitle">Soluciones personalizadas para tus objetivos</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Entrenamiento Personal</h3>
+                    <p>Sesiones individuales diseñadas específicamente para ti, enfocadas en tus objetivos y adaptadas a tu nivel de condición física.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Evaluación física completa</li>
+                        <li><i class="fas fa-check"></i> Plan personalizado</li>
+                        <li><i class="fas fa-check"></i> Seguimiento constante</li>
+                        <li><i class="fas fa-check"></i> Ajustes periódicos</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price">$250.000</span>
+                        <span class="period">/ mes</span>
+                    </div>
+                    <a href="calendar.html" class="btn btn-primary">Agendar Sesión</a>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Plan Nutrición + Entrenamiento</h3>
+                    <p>La combinación perfecta para maximizar resultados. Incluye plan de entrenamiento personalizado y plan nutricional adaptado a tus necesidades.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Todo del plan básico</li>
+                        <li><i class="fas fa-check"></i> Plan nutricional detallado</li>
+                        <li><i class="fas fa-check"></i> Recetas personalizadas</li>
+                        <li><i class="fas fa-check"></i> Ajustes semanales</li>
+                        <li><i class="fas fa-check"></i> Soporte por WhatsApp</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price">$400.000</span>
+                        <span class="period">/ mes</span>
+                    </div>
+                    <a href="calendar.html" class="btn btn-primary">Agendar Sesión</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Entrenamiento Grupal</h3>
+                    <p>Sesiones en grupos reducidos (máximo 4 personas) para quienes prefieren entrenar con amigos o familiares manteniendo la personalización.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Grupos reducidos</li>
+                        <li><i class="fas fa-check"></i> Ejercicios adaptados</li>
+                        <li><i class="fas fa-check"></i> Ambiente motivador</li>
+                        <li><i class="fas fa-check"></i> Precios reducidos</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price">$180.000</span>
+                        <span class="period">/ mes por persona</span>
+                    </div>
+                    <a href="calendar.html" class="btn btn-primary">Agendar Sesión</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Coaching Online</h3>
+                    <p>Ideal para quienes no pueden asistir presencialmente o viven en otra ciudad. Incluye seguimiento por videollamadas y app móvil.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Plan personalizado</li>
+                        <li><i class="fas fa-check"></i> Videollamadas semanales</li>
+                        <li><i class="fas fa-check"></i> Acceso a app exclusiva</li>
+                        <li><i class="fas fa-check"></i> Soporte por chat 24/7</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price">$200.000</span>
+                        <span class="period">/ mes</span>
+                    </div>
+                    <a href="#" class="btn btn-primary" data-modal="coaching-modal">Más Información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section class="calendar-preview section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Agenda tu Sesión</h2>
+                <p class="section-subtitle">Reserva tu espacio en mi calendario</p>
+            </div>
+            <div class="calendar-cta">
+                <div class="calendar-text">
+                    <h3>¿Listo para comenzar?</h3>
+                    <p>Agenda una sesión de evaluación inicial para discutir tus objetivos y crear un plan personalizado que se adapte a tus necesidades.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Evaluación física completa</li>
+                        <li><i class="fas fa-check-circle"></i> Análisis de objetivos</li>
+                        <li><i class="fas fa-check-circle"></i> Propuesta de plan personalizado</li>
+                    </ul>
+                </div>
+                <div class="calendar-action">
+                    <a href="calendar.html" class="btn btn-lg btn-primary">Ver Disponibilidad</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <h3>AUREUS</h3>
+                    <p>Transformando vidas a través del fitness personalizado</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Sobre Mí</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="shop.html">Tienda</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Calle Principal #123, Bogotá, Colombia</li>
+                        <li><i class="fas fa-phone"></i> +57 300 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@aureus.com</li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AUREUS. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

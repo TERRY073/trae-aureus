@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario | AUREUS</title>
+    <meta name="description" content="Agenda tu sesión de entrenamiento personalizado con AUREUS.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <span><strong>AUREUS</strong></span>
+                </a>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">Sobre Mí</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Servicios</a></li>
+                        <li class="nav-item"><a href="shop.html" class="nav-link">Tienda</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    </ul>
+                    <div class="nav-close" id="navClose">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <div class="nav-actions">
+                    <div class="currency-selector">
+                        <select id="currency">
+                            <option value="COP" selected>COP</option>
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                        </select>
+                    </div>
+                    <div class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="nav-toggle" id="navToggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Calendar Section -->
+    <section class="calendar-section section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Calendario de Sesiones</h2>
+                <p class="section-subtitle">Agenda tu sesión de entrenamiento personalizado</p>
+            </div>
+            
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <button id="prevMonth" class="calendar-nav-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <h3 id="currentMonth">Junio 2023</h3>
+                    <button id="nextMonth" class="calendar-nav-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="calendar-weekdays">
+                    <div>Dom</div>
+                    <div>Lun</div>
+                    <div>Mar</div>
+                    <div>Mié</div>
+                    <div>Jue</div>
+                    <div>Vie</div>
+                    <div>Sáb</div>
+                </div>
+                
+                <div class="calendar-days" id="calendarDays">
+                    <!-- Los días se cargarán dinámicamente desde calendar.js -->
+                </div>
+            </div>
+            
+            <div class="calendar-legend">
+                <div class="legend-item">
+                    <span class="legend-color available"></span>
+                    <span>Disponible</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color booked"></span>
+                    <span>Reservado</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color past"></span>
+                    <span>Pasado</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-form-section section" id="bookingForm" style="display: none;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Reservar Sesión</h2>
+                <p class="section-subtitle"><span id="selectedDate">Fecha seleccionada</span></p>
+            </div>
+            
+            <form class="booking-form" id="sessionBookingForm">
+                <div class="form-group">
+                    <label for="sessionType">Tipo de Sesión</label>
+                    <select id="sessionType" name="sessionType" required>
+                        <option value="">Selecciona un tipo de sesión</option>
+                        <option value="personal">Entrenamiento Personal</option>
+                        <option value="nutrition">Plan Nutrición + Entrenamiento</option>
+                        <option value="group">Entrenamiento Grupal</option>
+                        <option value="evaluation">Evaluación Inicial (Gratis)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="sessionTime">Horario</label>
+                    <select id="sessionTime" name="sessionTime" required>
+                        <option value="">Selecciona un horario</option>
+                        <!-- Los horarios se cargarán dinámicamente según disponibilidad -->
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookingName">Nombre Completo</label>
+                        <input type="text" id="bookingName" name="bookingName" placeholder="Tu nombre completo" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingEmail">Email</label>
+                        <input type="email" id="bookingEmail" name="bookingEmail" placeholder="Tu email" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookingPhone">Teléfono</label>
+                        <input type="tel" id="bookingPhone" name="bookingPhone" placeholder="Tu teléfono" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingGoal">Objetivo Principal</label>
+                        <select id="bookingGoal" name="bookingGoal">
+                            <option value="">Selecciona tu objetivo</option>
+                            <option value="weight-loss">Pérdida de peso</option>
+                            <option value="muscle-gain">Ganancia muscular</option>
+                            <option value="fitness">Mejorar condición física</option>
+                            <option value="health">Salud general</option>
+                            <option value="other">Otro</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="bookingNotes">Notas Adicionales</label>
+                    <textarea id="bookingNotes" name="bookingNotes" rows="3" placeholder="Información adicional, condiciones médicas, etc."></textarea>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancelBooking">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Confirmar Reserva</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="img/logo.svg" alt="AUREUS Logo">
+                    <h3>AUREUS</h3>
+                    <p>Transformando vidas a través del fitness personalizado</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Sobre Mí</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="shop.html">Tienda</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Calle Principal #123, Bogotá, Colombia</li>
+                        <li><i class="fas fa-phone"></i> +57 300 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@aureus.com</li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AUREUS. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/calendar.js"></script>
+</body>
+</html>
